@@ -367,14 +367,14 @@
       function filtered() {
         var q = normalize(state.query);
         var qNum = q.replace(/^#/, '');
+        var isNumberQuery = /^\d+번?$/.test(qNum);
         var items = state.products.filter(function (p) {
           if (!q) return true;
-          var fields = [p.id, '#' + p.id, p.title, p.spec, p.tag, p.price, p.label, p.date];
+          // 번호만 입력하면(예: 12, #12, 12번) 해당 번호 상품만 매칭
+          if (isNumberQuery) return String(p.id) === qNum.replace(/번$/, '');
+          var fields = [p.id, '#' + p.id, p.title, p.spec, p.tag, p.price, p.label];
           var hay = normalize(fields.join(' '));
-          if (hay.indexOf(q) !== -1) return true;
-          // "12번" / "#12" 처럼 번호만 입력해도 매칭
-          if (/^\d+번?$/.test(qNum) && String(p.id) === qNum) return true;
-          return false;
+          return hay.indexOf(q) !== -1;
         });
         if (state.sort === 'number') {
           items.sort(function (a, b) { return a.id - b.id; });
