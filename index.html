@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>오늘의 픽템 — 전체 링크 모음</title>
+  <meta name="description" content="오늘의 픽템(@todays_picktem)이 소개한 생활 꿀템의 쿠팡 구매 링크와 쇼츠 영상을 한 곳에서 찾아보세요." />
+  <meta property="og:title" content="오늘의 픽템 — 전체 링크 모음" />
+  <meta property="og:description" content="번호·상품명·키워드로 오늘의 픽템 쿠팡 링크와 쇼츠를 바로 찾아보세요." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ff5a36'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='700'%3E%ED%94%BD%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --text: #171a1f;
+      --muted: #69707c;
+      --line: #e6e8ec;
+      --accent: #ff5a36;
+      --accent-dark: #e8411c;
+      --accent-soft: #fff1ec;
+      --yt: #e62117;
+      --yt-soft: #fff0ef;
+      --blue: #2b6df6;
+      --blue-soft: #eef4ff;
+      --green: #0f8f5f;
+      --green-soft: #e9f8f1;
+      --radius: 16px;
+      --shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 4px 14px rgba(16, 24, 40, 0.06);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+        "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+    /* Header */
+    .hero {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      padding: 26px 0 20px;
+    }
+    .brand-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .brand-mark {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; border-radius: 10px;
+      background: var(--accent); color: #fff; font-weight: 800; font-size: 17px;
+      letter-spacing: -0.5px; flex: none;
+    }
+    .brand-name { font-size: 20px; font-weight: 800; letter-spacing: -0.4px; }
+    .brand-handle {
+      display: inline-block; font-size: 12px; font-weight: 600; color: var(--muted);
+      background: var(--bg); border: 1px solid var(--line); border-radius: 999px;
+      padding: 3px 9px; text-decoration: none;
+    }
+    .hero h1 {
+      margin: 14px 0 6px; font-size: 24px; line-height: 1.3; letter-spacing: -0.6px;
+    }
+    .hero p { margin: 0; color: var(--muted); font-size: 14px; }
+    .disclosure {
+      margin-top: 14px; padding: 10px 12px; border-radius: 12px;
+      background: var(--accent-soft); border: 1px solid #ffd9cd;
+      color: #8a321a; font-size: 12.5px; line-height: 1.5;
+    }
+
+    /* Controls */
+    .controls { padding: 16px 0 4px; }
+    .search-box {
+      position: relative; display: flex; align-items: center;
+    }
+    .search-box svg {
+      position: absolute; left: 14px; width: 18px; height: 18px; color: var(--muted);
+      pointer-events: none;
+    }
+    #search {
+      width: 100%; height: 48px; padding: 0 44px 0 42px;
+      border: 1.5px solid var(--line); border-radius: 14px;
+      background: var(--surface); color: var(--text);
+      font-family: inherit; font-size: 16px; /* iOS zoom 방지 */
+      outline: none; transition: border-color .15s, box-shadow .15s;
+    }
+    #search::placeholder { color: #99a0aa; }
+    #search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(255, 90, 54, 0.14); }
+    .clear-btn {
+      position: absolute; right: 8px; width: 32px; height: 32px;
+      display: none; align-items: center; justify-content: center;
+      border: 0; border-radius: 50%; background: var(--bg); color: var(--muted);
+      font-size: 18px; line-height: 1; cursor: pointer;
+    }
+    .clear-btn.show { display: inline-flex; }
+
+    .toolbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; margin-top: 12px; flex-wrap: wrap;
+    }
+    .count { font-size: 13px; color: var(--muted); }
+    .count strong { color: var(--text); }
+    .sort-toggle {
+      display: inline-flex; background: var(--surface); border: 1px solid var(--line);
+      border-radius: 999px; padding: 3px; gap: 2px;
+    }
+    .sort-toggle button {
+      border: 0; background: transparent; color: var(--muted);
+      font-family: inherit; font-size: 13px; font-weight: 600;
+      padding: 7px 13px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+    }
+    .sort-toggle button[aria-pressed="true"] {
+      background: var(--text); color: #fff;
+    }
+
+    /* Cards */
+    .list { padding: 14px 0 8px; display: grid; gap: 12px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 10px;
+      scroll-margin-top: 12px;
+    }
+    .card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .num {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 42px; height: 28px; padding: 0 9px; border-radius: 9px;
+      background: var(--text); color: #fff; font-size: 14px; font-weight: 800;
+      font-variant-numeric: tabular-nums; letter-spacing: 0.2px;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      height: 26px; padding: 0 9px; border-radius: 8px;
+      font-size: 12px; font-weight: 700; white-space: nowrap;
+    }
+    .badge.rocket { background: var(--blue-soft); color: var(--blue); }
+    .badge.tag { background: var(--green-soft); color: var(--green); font-weight: 600; }
+    .price {
+      margin-left: auto; font-size: 15px; font-weight: 800; color: var(--accent-dark);
+      white-space: nowrap;
+    }
+    .card h2 {
+      margin: 0; font-size: 17.5px; line-height: 1.38; letter-spacing: -0.3px; font-weight: 700;
+    }
+    .spec { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+    .actions { display: flex; gap: 8px; margin-top: 2px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      height: 46px; border-radius: 12px; text-decoration: none;
+      font-size: 15px; font-weight: 700; letter-spacing: -0.2px;
+      transition: transform .06s ease, filter .15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn svg { width: 17px; height: 17px; flex: none; }
+    .btn-primary {
+      flex: 1 1 auto; background: var(--accent); color: #fff;
+      box-shadow: 0 4px 12px rgba(255, 90, 54, 0.28);
+    }
+    .btn-primary:hover { filter: brightness(0.96); }
+    .btn-secondary {
+      flex: 0 0 auto; padding: 0 14px; background: var(--surface);
+      color: var(--text); border: 1.5px solid var(--line);
+    }
+    .btn-secondary:hover { background: var(--bg); }
+    .btn-secondary svg { color: var(--yt); }
+    .card-foot {
+      margin: 0; font-size: 11.5px; color: #8b929c;
+      display: flex; align-items: center; gap: 5px;
+    }
+
+    /* States */
+    .state {
+      background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius);
+      padding: 36px 16px; text-align: center; color: var(--muted); font-size: 14px;
+    }
+    .state strong { display: block; color: var(--text); font-size: 16px; margin-bottom: 4px; }
+    .state button {
+      margin-top: 14px; height: 40px; padding: 0 16px; border-radius: 10px;
+      border: 1.5px solid var(--line); background: var(--surface);
+      font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+
+    /* Footer */
+    footer { padding: 8px 0 40px; }
+    .foot-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 18px 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .foot-card p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+    .yt-link {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      height: 46px; border-radius: 12px; background: #171a1f; color: #fff;
+      text-decoration: none; font-size: 14.5px; font-weight: 700;
+    }
+    .yt-link svg { width: 20px; height: 20px; color: #ff4b3e; }
+    .copy { margin: 16px 0 0 !important; text-align: center; font-size: 12px; color: #8b929c; }
+
+    @media (min-width: 640px) {
+      .hero h1 { font-size: 29px; }
+      .list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .card { padding: 18px; }
+      .card h2 { font-size: 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">픽</span>
+        <span class="brand-name">오늘의 픽템</span>
+        <a class="brand-handle" href="https://www.youtube.com/@todays_picktem" target="_blank" rel="noopener noreferrer">@todays_picktem</a>
+      </div>
+      <h1>오늘의 픽템 전체 링크 모음</h1>
+      <p>매일 소개하는 생활 꿀템을 번호·상품명·키워드로 찾아보세요.</p>
+      <div class="disclosure" role="note">
+        이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="검색 및 정렬">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <label class="sr-only" for="search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">상품 검색</label>
+        <input id="search" type="search" inputmode="search" autocomplete="off"
+          placeholder="번호(예: 12)·상품명·키워드로 검색" aria-describedby="result-count" />
+        <button class="clear-btn" id="clear" type="button" aria-label="검색어 지우기">×</button>
+      </div>
+      <div class="toolbar">
+        <span class="count" id="result-count" aria-live="polite">불러오는 중…</span>
+        <div class="sort-toggle" role="group" aria-label="정렬 방식">
+          <button type="button" data-sort="recent" aria-pressed="true">최신순</button>
+          <button type="button" data-sort="number" aria-pressed="false">번호순</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="list" id="list" aria-label="상품 목록"></section>
+    <noscript>
+      <div class="state" style="margin-top:14px">JavaScript를 켜면 상품 목록을 불러올 수 있어요.</div>
+    </noscript>
+
+    <footer>
+      <div class="foot-card">
+        <p>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+        <p>표시된 가격은 작성 시점 기준이며, 실제 판매가는 쿠팡 상품 페이지에서 확인해 주세요. 재고는 조기 소진될 수 있습니다.</p>
+        <a class="yt-link" href="https://www.youtube.com/@todays_picktem" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.75-1.77C18.3 5 12 5 12 5s-6.3 0-7.85.43A2.5 2.5 0 0 0 2.4 7.2 26.2 26.2 0 0 0 2 12a26.2 26.2 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.75 1.77C5.7 19 12 19 12 19s6.3 0 7.85-.43a2.5 2.5 0 0 0 1.75-1.77A26.2 26.2 0 0 0 22 12a26.2 26.2 0 0 0-.4-4.8ZM10 15.2V8.8l5.4 3.2-5.4 3.2Z"/></svg>
+          YouTube에서 오늘의 픽템 쇼츠 보기
+        </a>
+        <p class="copy">© 오늘의 픽템 · @todays_picktem</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var listEl = document.getElementById('list');
+      var countEl = document.getElementById('result-count');
+      var searchEl = document.getElementById('search');
+      var clearEl = document.getElementById('clear');
+      var sortBtns = Array.prototype.slice.call(document.querySelectorAll('.sort-toggle button'));
+
+      var state = { products: [], query: '', sort: 'recent' };
+
+      function normalize(s) {
+        return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '');
+      }
+
+      function isHttpUrl(u) {
+        return typeof u === 'string' && /^https?:\/\//i.test(u);
+      }
+
+      function buildCard(p) {
+        var card = document.createElement('article');
+        card.className = 'card';
+        card.id = 'p-' + p.id;
+
+        var top = document.createElement('div');
+        top.className = 'card-top';
+
+        var num = document.createElement('span');
+        num.className = 'num';
+        num.textContent = '#' + p.id;
+        top.appendChild(num);
+
+        if (p.rocket) {
+          var rocket = document.createElement('span');
+          rocket.className = 'badge rocket';
+          rocket.textContent = '로켓배송';
+          top.appendChild(rocket);
+        }
+        if (p.tag) {
+          var tag = document.createElement('span');
+          tag.className = 'badge tag';
+          tag.textContent = p.tag;
+          top.appendChild(tag);
+        }
+        if (p.price) {
+          var price = document.createElement('span');
+          price.className = 'price';
+          price.textContent = p.price;
+          top.appendChild(price);
+        }
+        card.appendChild(top);
+
+        var h2 = document.createElement('h2');
+        h2.textContent = p.title || '';
+        card.appendChild(h2);
+
+        if (p.spec) {
+          var spec = document.createElement('p');
+          spec.className = 'spec';
+          spec.textContent = p.spec;
+          card.appendChild(spec);
+        }
+
+        var actions = document.createElement('div');
+        actions.className = 'actions';
+
+        var coupang = document.createElement('a');
+        coupang.className = 'btn btn-primary';
+        coupang.href = isHttpUrl(p.coupangUrl) ? p.coupangUrl : '#';
+        coupang.target = '_blank';
+        coupang.rel = 'noopener noreferrer sponsored';
+        coupang.setAttribute('aria-label', '#' + p.id + ' ' + (p.title || '') + ' 쿠팡에서 보기 (새 창)');
+        coupang.innerHTML = '쿠팡에서 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M9 7h8v8"></path></svg>';
+        actions.appendChild(coupang);
+
+        if (isHttpUrl(p.shortsUrl)) {
+          var shorts = document.createElement('a');
+          shorts.className = 'btn btn-secondary';
+          shorts.href = p.shortsUrl;
+          shorts.target = '_blank';
+          shorts.rel = 'noopener noreferrer';
+          shorts.setAttribute('aria-label', '#' + p.id + ' ' + (p.title || '') + ' 쇼츠 보기 (새 창)');
+          shorts.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.75-1.77C18.3 5 12 5 12 5s-6.3 0-7.85.43A2.5 2.5 0 0 0 2.4 7.2 26.2 26.2 0 0 0 2 12a26.2 26.2 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.75 1.77C5.7 19 12 19 12 19s6.3 0 7.85-.43a2.5 2.5 0 0 0 1.75-1.77A26.2 26.2 0 0 0 22 12a26.2 26.2 0 0 0-.4-4.8ZM10 15.2V8.8l5.4 3.2-5.4 3.2Z"/></svg> 쇼츠 보기';
+          actions.appendChild(shorts);
+        }
+        card.appendChild(actions);
+
+        if (p.date) {
+          var foot = document.createElement('p');
+          foot.className = 'card-foot';
+          foot.textContent = '소개일 ' + p.date + (p.label ? ' · 프로필 링크: ' + p.label : '');
+          card.appendChild(foot);
+        }
+        return card;
+      }
+
+      function filtered() {
+        var q = normalize(state.query);
+        var qNum = q.replace(/^#/, '');
+        var items = state.products.filter(function (p) {
+          if (!q) return true;
+          var fields = [p.id, '#' + p.id, p.title, p.spec, p.tag, p.price, p.label, p.date];
+          var hay = normalize(fields.join(' '));
+          if (hay.indexOf(q) !== -1) return true;
+          // "12번" / "#12" 처럼 번호만 입력해도 매칭
+          if (/^\d+번?$/.test(qNum) && String(p.id) === qNum) return true;
+          return false;
+        });
+        if (state.sort === 'number') {
+          items.sort(function (a, b) { return a.id - b.id; });
+        } else {
+          items.sort(function (a, b) {
+            if (a.date !== b.date) return String(b.date).localeCompare(String(a.date));
+            return b.id - a.id;
+          });
+        }
+        return items;
+      }
+
+      function render() {
+        var items = filtered();
+        listEl.textContent = '';
+        if (!items.length) {
+          var empty = document.createElement('div');
+          empty.className = 'state';
+          empty.style.gridColumn = '1 / -1';
+          var strong = document.createElement('strong');
+          strong.textContent = '검색 결과가 없어요';
+          empty.appendChild(strong);
+          empty.appendChild(document.createTextNode('다른 번호나 키워드로 찾아보세요.'));
+          listEl.appendChild(empty);
+        } else {
+          var frag = document.createDocumentFragment();
+          items.forEach(function (p) { frag.appendChild(buildCard(p)); });
+          listEl.appendChild(frag);
+        }
+        var total = state.products.length;
+        countEl.innerHTML = '';
+        var strongCount = document.createElement('strong');
+        strongCount.textContent = String(items.length);
+        countEl.appendChild(document.createTextNode('전체 ' + total + '개 중 '));
+        countEl.appendChild(strongCount);
+        countEl.appendChild(document.createTextNode('개 표시'));
+      }
+
+      function showError() {
+        listEl.textContent = '';
+        var box = document.createElement('div');
+        box.className = 'state';
+        box.style.gridColumn = '1 / -1';
+        var strong = document.createElement('strong');
+        strong.textContent = '상품 목록을 불러오지 못했어요';
+        box.appendChild(strong);
+        box.appendChild(document.createTextNode('잠시 후 다시 시도해 주세요.'));
+        var retry = document.createElement('button');
+        retry.type = 'button';
+        retry.textContent = '다시 불러오기';
+        retry.addEventListener('click', load);
+        box.appendChild(retry);
+        listEl.appendChild(box);
+        countEl.textContent = '불러오기 실패';
+      }
+
+      function load() {
+        countEl.textContent = '불러오는 중…';
+        fetch('./products.json', { cache: 'no-store' })
+          .then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          })
+          .then(function (data) {
+            if (!Array.isArray(data)) throw new Error('products.json 형식 오류');
+            state.products = data.filter(function (p) { return p && p.id != null; });
+            render();
+          })
+          .catch(function () { showError(); });
+      }
+
+      searchEl.addEventListener('input', function () {
+        state.query = searchEl.value;
+        clearEl.classList.toggle('show', searchEl.value.length > 0);
+        render();
+      });
+      clearEl.addEventListener('click', function () {
+        searchEl.value = '';
+        state.query = '';
+        clearEl.classList.remove('show');
+        searchEl.focus();
+        render();
+      });
+      sortBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.sort = btn.getAttribute('data-sort');
+          sortBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          render();
+        });
+      });
+
+      load();
+    })();
+  </script>
+</body>
+</html>
