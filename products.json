@@ -154,5 +154,29 @@
     "label": "오랄비 크로스액션 칫솔 12개 (쿠팡)",
     "date": "2026-12-25",
     "rocket": true
+  },
+  {
+    "id": 14,
+    "title": "하이브라이트 A4 복사용지 80g 5,000매",
+    "price": "32,900원",
+    "spec": "A4 80g · 5,000매 대용량 · 연말 사무실 비축용 · 로켓배송",
+    "tag": "사무용품",
+    "coupangUrl": "https://link.coupang.com/a/jNc9KnP4yi",
+    "shortsUrl": "https://youtube.com/shorts/doRVgYgSyok",
+    "label": "하이브라이트 A4 복사용지 80g 5,000매 (쿠팡)",
+    "date": "2026-12-26",
+    "rocket": true
+  },
+  {
+    "id": 15,
+    "title": "피지 모락셀라 실내건조 세탁세제 코튼향 리필 2.3L",
+    "price": "12,850원",
+    "spec": "빨래 쉰내 냄새제거 · 실내건조용 · 코튼향 · 2.3L 리필 · 로켓배송",
+    "tag": "겨울 빨래",
+    "coupangUrl": "https://link.coupang.com/a/jNdcLzR4RE",
+    "shortsUrl": "https://youtube.com/shorts/7x2s2u1nSgI",
+    "label": "피지 모락셀라 실내건조 세탁세제 코튼향 2.3L (쿠팡)",
+    "date": "2026-12-26",
+    "rocket": true
   }
 ]
