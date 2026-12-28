@@ -178,5 +178,29 @@
     "label": "피지 모락셀라 실내건조 세탁세제 코튼향 2.3L (쿠팡)",
     "date": "2026-12-26",
     "rocket": true
+  },
+  {
+    "id": 16,
+    "title": "LANGDOO 26구역 발열조끼 남녀공용 4구역 독립제어 3단계 온도조절 USB/DC 겸용",
+    "price": "39,800원",
+    "spec": "4구역 독립제어 · 3단계 온도조절 · USB/DC 겸용 · 남녀공용",
+    "tag": "한파 온열",
+    "coupangUrl": "https://link.coupang.com/a/jQwM4LI5MO",
+    "shortsUrl": "https://youtube.com/shorts/Wne5TsSMnhg",
+    "label": "LANGDOO 26구역 발열조끼 (쿠팡)",
+    "date": "2026-12-28",
+    "rocket": false
+  },
+  {
+    "id": 17,
+    "title": "아동용 시나모롤 예티 바로인 반목부츠",
+    "price": "21,100원",
+    "spec": "바로 신는 반목 디자인 · 보온 안감 · 로켓배송(내일 도착 보장)",
+    "tag": "아동 방한",
+    "coupangUrl": "https://link.coupang.com/a/jQwSN0InwO",
+    "shortsUrl": "https://youtube.com/shorts/0-GvdkTx0UM",
+    "label": "아동용 시나모롤 예티 바로인 반목부츠 (쿠팡)",
+    "date": "2026-12-28",
+    "rocket": true
   }
 ]
