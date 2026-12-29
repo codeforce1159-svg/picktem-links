@@ -3,7 +3,7 @@
 유튜브 쇼츠 채널 [오늘의 픽템(@todays_picktem)](https://www.youtube.com/@todays_picktem)에서 소개한 상품의 쿠팡 파트너스 링크와 쇼츠 영상을 한 페이지에 모아 둔 링크 모음입니다.
 
 - 페이지: https://codeforce1159-svg.github.io/picktem-links/
-- 데이터: `products.json` (1번~17번 상품)
+- 데이터: `products.json` (1번~19번 상품)
 - 화면: `index.html` (단일 파일, 외부 빌드 도구 없음 — GitHub Pages가 `main` 브랜치에서 자동 배포)
 
 ## 새 상품 추가 방법 (매일 쇼츠 업로드 후)
