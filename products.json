@@ -226,5 +226,29 @@
     "label": "제시본 기모 골덴 와이드 팬츠 1+1 (쿠팡)",
     "date": "2026-12-29",
     "rocket": false
+  },
+  {
+    "id": 20,
+    "title": "타이탄워크 에어홀 안면 방한마스크 김서림방지 기모",
+    "price": "18,900원",
+    "spec": "기모 안감 · 에어홀 김서림방지 · Free Size(블랙/화이트) · 정가 42,900원",
+    "tag": "겨울 출근",
+    "coupangUrl": "https://link.coupang.com/a/jTQIH5c7Qi",
+    "shortsUrl": "https://youtube.com/shorts/flGQxYtvWag",
+    "label": "타이탄워크 에어홀 안면 방한마스크 (쿠팡)",
+    "date": "2026-12-30",
+    "rocket": false
+  },
+  {
+    "id": 21,
+    "title": "휘슬러 인덕션 카타니아 프라이팬 24cm",
+    "price": "49,900원",
+    "spec": "인덕션 전용 · 24cm · 로켓배송(내일 도착) · 골드박스 특가 · 정가 194,000원",
+    "tag": "주방 인덕션",
+    "coupangUrl": "https://link.coupang.com/a/jTQMAWklyu",
+    "shortsUrl": "https://youtube.com/shorts/M9_KFiojMfg",
+    "label": "휘슬러 인덕션 카타니아 프라이팬 24cm (쿠팡)",
+    "date": "2026-12-30",
+    "rocket": true
   }
 ]
