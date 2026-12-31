@@ -250,5 +250,29 @@
     "label": "휘슬러 인덕션 카타니아 프라이팬 24cm (쿠팡)",
     "date": "2026-12-30",
     "rocket": true
+  },
+  {
+    "id": 22,
+    "title": "JLVJ 남성 경량패딩 점퍼 아빠옷 중년 남성 겨울 아우터",
+    "price": "27,060원",
+    "spec": "가을·겨울 경량패딩 · 중년 남성 아우터 · 70% 할인 표시",
+    "tag": "겨울 출근",
+    "coupangUrl": "https://link.coupang.com/a/jVvHd6RuPA",
+    "shortsUrl": "https://youtube.com/shorts/zUzZZ9y3iZE",
+    "label": "JLVJ 남성 경량패딩 점퍼 (쿠팡)",
+    "date": "2026-12-31",
+    "rocket": false
+  },
+  {
+    "id": 23,
+    "title": "하루박스 KC인증 아동 겨울 장갑 1+1 (자동차 디자인)",
+    "price": "14,800원",
+    "spec": "1+1 구성 · KC인증 · 자동차 디자인 · 51% 할인 표시",
+    "tag": "아동 방한",
+    "coupangUrl": "https://link.coupang.com/a/jVvJxOA1aC",
+    "shortsUrl": "https://youtube.com/shorts/dkOHHKMr2m4",
+    "label": "하루박스 아동 겨울 장갑 1+1 (쿠팡)",
+    "date": "2026-12-31",
+    "rocket": false
   }
 ]
