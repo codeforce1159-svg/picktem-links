@@ -274,5 +274,29 @@
     "label": "하루박스 아동 겨울 장갑 1+1 (쿠팡)",
     "date": "2026-12-31",
     "rocket": false
+  },
+  {
+    "id": 24,
+    "title": "무선 휴대용 전동 칼갈이 (핸드헬드)",
+    "price": "33,900원",
+    "spec": "핸드헬드 방식 · 무선 휴대용 전동 칼갈이 · 할인율 높은 상품 목록 18위",
+    "tag": "주방 칼갈이",
+    "coupangUrl": "https://link.coupang.com/a/jXaoiYyJBk",
+    "shortsUrl": "https://youtube.com/shorts/R6FzFL5C3zM",
+    "label": "무선 휴대용 전동 칼갈이 (쿠팡)",
+    "date": "2027-01-01",
+    "rocket": false
+  },
+  {
+    "id": 25,
+    "title": "코멧 아웃도어 휴대용 높이조절 캠핑스툴 (아몬드, 2개)",
+    "price": "11,620원",
+    "spec": "높이조절 · 휴대용 · 아몬드 색상 2개 세트 · 로켓배송(내일 도착)",
+    "tag": "캠핑 아웃도어",
+    "coupangUrl": "https://link.coupang.com/a/jXatlqxqX6",
+    "shortsUrl": "https://youtube.com/shorts/H2Lmo7GFwnM",
+    "label": "코멧 아웃도어 높이조절 캠핑스툴 (쿠팡)",
+    "date": "2027-01-01",
+    "rocket": true
   }
 ]
