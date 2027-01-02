@@ -298,5 +298,29 @@
     "label": "코멧 아웃도어 높이조절 캠핑스툴 (쿠팡)",
     "date": "2027-01-01",
     "rocket": true
+  },
+  {
+    "id": 26,
+    "title": "스카치브라이트 올뉴 정전기 청소포 200매",
+    "price": "13,170원",
+    "spec": "정전기 흡착 · 200매 대용량 · 로켓배송(내일 도착) · 골드박스 20위",
+    "tag": "바닥 청소",
+    "coupangUrl": "https://link.coupang.com/a/jYPeSbJjhY",
+    "shortsUrl": "https://youtube.com/shorts/hXGkUaz2m74",
+    "label": "스카치브라이트 정전기 청소포 200매 (쿠팡)",
+    "date": "2027-01-02",
+    "rocket": true
+  },
+  {
+    "id": 27,
+    "title": "보로탈코 크레마 벨루탄테 바디크림 150ml 3개",
+    "price": "31,580원",
+    "spec": "150ml 3개 구성 · 샤워 후 물기 있을 때 바로 바르기 · 골드박스 10위",
+    "tag": "겨울 보습",
+    "coupangUrl": "https://link.coupang.com/a/jYPf8gP4Gi",
+    "shortsUrl": "https://youtube.com/shorts/udF9JRBKiWs",
+    "label": "보로탈코 크레마 벨루탄테 바디크림 150ml 3개 (쿠팡)",
+    "date": "2027-01-02",
+    "rocket": false
   }
 ]
